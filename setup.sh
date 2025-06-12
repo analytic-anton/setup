@@ -19,9 +19,9 @@ FORMULAE=(
     python
     r
     ruff
-    uv
 
     # frameworks
+    uv
     poetry
     docker-compose
     sqlite
