@@ -18,7 +18,8 @@ FORMULAE=(
     # coding
     python
     r
-    ruff # pyhton code formatter
+    ruff
+    uv
 
     # frameworks
     poetry
