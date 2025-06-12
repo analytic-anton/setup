@@ -74,7 +74,7 @@ CASKS=(
 
     # drivers
     logitune
-    logi-options-plus
+    # logi-options+ todo: try manually, as the last version seem ot be broken
 )
 brew install --cask ${CASKS[@]}
 
