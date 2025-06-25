@@ -17,8 +17,10 @@ echo "Alright, we are all set! Starting to install formulae..."
 FORMULAE=(
     # coding
     python
-    r
     ruff
+    r
+    typescript
+    node
 
     # frameworks
     uv
