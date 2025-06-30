@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-echo "Okay, lets go!"
+echo "Okay, lets go! Please stay with me to enter your password when prompted."
 
 # check if brew is installed
 echo "I'm just looking for brew..."
@@ -22,12 +22,13 @@ FORMULAE=(
     typescript
     node
 
-    # frameworks
+    # python package managers
     uv
     poetry
-    docker-compose
+    
+    # databases
     sqlite
-    postgresql@14
+    postgresql
 
     # utils
     fish
@@ -55,7 +56,7 @@ CASKS=(
 
     # security
     secretive
-    bitwarden
+    proton-pass
 
     # general applications
     vlc
@@ -76,8 +77,13 @@ CASKS=(
 
     # drivers
     logitune
-    # logi-options+ todo: try manually, as the last version seem ot be broken
+    # logi-options+ todo: try manually, as the last version seems to be corrupted
 )
 brew install --cask ${CASKS[@]}
 
-echo "All done, you are good to go!"
+# set fish as default shell
+echo "Setting fish as default shell..."
+echo /opt/homebrew/bin/fish | sudo tee -a /etc/shells
+chsh -s /opt/homebrew/bin/fish
+
+echo "All done, you are good to go! Please restart your device to apply all changes."
